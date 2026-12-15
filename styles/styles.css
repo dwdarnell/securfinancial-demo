@@ -395,17 +395,40 @@ header nav .nav-tools a.button:any-link {
 
 /* Hero */
 main .hero {
-  min-height: 420px;
+  min-height: 460px;
   color: #fff;
+  justify-content: center;
+}
+
+main .hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgb(26 31 43 / 75%) 0%, rgb(26 31 43 / 45%) 45%, rgb(26 31 43 / 0%) 80%);
 }
 
 main .hero h1 {
   color: #fff;
-  max-width: 14ch;
+  max-width: 18ch;
+  font-size: 3.2rem;
+  line-height: 1.1;
+  text-shadow: 0 2px 8px rgb(0 0 0 / 40%);
 }
 
 main .hero p {
   color: #fff;
+  font-size: 1.2rem;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 40%);
+}
+
+main .hero .button-container {
+  margin-top: 24px;
+}
+
+main .cards .cards-card-image img {
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
 }
 
 /* Cards */
