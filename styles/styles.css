@@ -1,3 +1,5 @@
+/* ===== LINE 1 of styles/styles.css: paste this @import ===== */
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
 /*
  * Copyright 2020 Adobe. All rights reserved.
  * This file is licensed to you under the Apache License, Version 2.0 (the "License");
@@ -322,4 +324,117 @@ main .section.highlight {
   background-color: var(--light-color);
   margin: 0;
   padding: 40px 0;
+}
+/* ===== Paste everything below at the BOTTOM of styles/styles.css ===== */
+/* SecurFinancial demo brand (stand-in values estimated from screenshots; pale blue #cbe7f0 is exact) */
+:root {
+  --sf-teal: #028a9b;
+  --sf-navy: #1a1f2b;
+  --sf-pale: #cbe7f0;
+  --sf-light: #f4f8fa;
+  --sf-text: #1a1f2b;
+  --body-font-family: 'Source Sans 3', 'Helvetica Neue', arial, sans-serif;
+  --heading-font-family: 'Source Sans 3', 'Helvetica Neue', arial, sans-serif;
+  --link-color: var(--sf-teal);
+  --link-hover-color: var(--sf-navy);
+  --background-color: #fff;
+  --text-color: var(--sf-text);
+  --light-color: var(--sf-light);
+  --dark-color: var(--sf-navy);
+}
+
+body {
+  font-family: var(--body-font-family);
+  color: var(--sf-text);
+}
+
+main h1, main h2, main h3 {
+  font-family: var(--heading-font-family);
+  font-weight: 700;
+  color: var(--sf-navy);
+}
+
+/* Buttons */
+main a.button:any-link,
+main a.button.primary:any-link {
+  background-color: var(--sf-teal);
+  border: 2px solid var(--sf-teal);
+  border-radius: 24px;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.6em 1.6em;
+}
+
+main a.button:hover {
+  background-color: var(--sf-navy);
+  border-color: var(--sf-navy);
+}
+
+main a.button.secondary:any-link {
+  background-color: var(--sf-pale);
+  border: 2px solid var(--sf-pale);
+  color: var(--sf-navy);
+}
+
+/* Header */
+header nav {
+  background: #fff;
+  border-bottom: 1px solid var(--sf-pale);
+}
+
+header nav a:any-link {
+  color: var(--sf-navy);
+  font-weight: 600;
+}
+
+header nav .nav-tools a.button:any-link {
+  background-color: var(--sf-pale);
+  border-color: var(--sf-pale);
+  color: var(--sf-navy);
+}
+
+/* Hero */
+main .hero {
+  min-height: 420px;
+  color: #fff;
+}
+
+main .hero h1 {
+  color: #fff;
+  max-width: 14ch;
+}
+
+main .hero p {
+  color: #fff;
+}
+
+/* Cards */
+main .cards > ul > li {
+  background: #fff;
+  border: 1px solid var(--sf-pale);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+main .cards .cards-card-body h3 {
+  color: var(--sf-navy);
+}
+
+/* Columns */
+main .columns img {
+  border-radius: 12px;
+}
+
+/* Footer */
+footer {
+  background: var(--sf-navy);
+  color: #fff;
+}
+
+footer a:any-link {
+  color: var(--sf-pale);
+}
+
+footer p {
+  font-size: 0.8rem;
 }
