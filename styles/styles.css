@@ -449,15 +449,17 @@ main .columns img {
 }
 
 /* Footer */
-footer {
-  background: var(--sf-navy);
+footer,
+footer .footer {
+  background-color: var(--sf-navy);
   color: #fff;
 }
 
-footer a:any-link {
+footer .footer a:any-link {
   color: var(--sf-pale);
 }
 
-footer p {
-  font-size: 0.8rem;
+footer .footer p {
+  color: #fff;
+  font-size: 0.85rem;
 }
